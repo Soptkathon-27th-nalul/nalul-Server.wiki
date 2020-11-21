@@ -1,0 +1,43 @@
+## 게시글 작성
+METHOD | PATH | EXPLANATION
+---- | ---- | ---- 
+POST | /posts | 게시글 작성
+
+### req Header
+```
+accessToken : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjgsIm5hbWUiOiLsp4DtmJwiLCJpYXQiOjE1OTcxMTEzNDMsImV4cCI6MTU5NzExNDk0MywiaXNzIjoiZHVrc3VuZyJ9.VE1M6XqCZyrXZry9GWrvmuiMHfSK6BM9iizEkJ3nzoc"
+```
+### req Body
+```
+{
+    "classId": 1,
+    "questionId": 10,
+    "imgUrl": "/parhhhhhh",
+    "contents": "슬퍼요ㅠ_ㅠ"
+}
+```
+- - - 
+### res Body
+**게시글 작성 성공**
+```
+{
+    "status": 200,
+    "success": true,
+    "message": "게시글 작성 성공",
+}
+```
+**게시글 작성 실패**
+```
+{
+    "status": 400,
+    "success": false,
+    "message": "게시글 작성 실패."
+}
+```
+**INTERNAL SERVER ERROR**
+```
+{
+    "status": 500,
+    "message": "서버 내부 에러"
+}
+```
