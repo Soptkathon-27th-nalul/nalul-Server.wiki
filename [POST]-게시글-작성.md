@@ -24,7 +24,13 @@ accessToken : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjgsIm5hbWUiOiLsp4Dt
 {
     "status": 200,
     "success": true,
-    "message": "게시글 작성 성공",
+    "message": "게시글 생성 완료",
+    "data": {
+        "id": 1,
+        "contents": "슬퍼요ㅠ_ㅠ",
+        "updatedAt": "2020-11-21T22:37:06.434Z",
+        "createdAt": "2020-11-21T22:37:06.434Z"
+    }
 }
 ```
 **게시글 작성 실패**
