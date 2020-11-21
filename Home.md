@@ -9,8 +9,7 @@
 
 
 ### Detail
-* [[GET] 현재 들리는 소리 정보 요청](https://github.com/CapstoneDesign2020/Soundee-Server/wiki/%5BGET%5D-%ED%98%84%EC%9E%AC-%EB%93%A4%EB%A6%AC%EB%8A%94-%EC%86%8C%EB%A6%AC-%EC%A0%95%EB%B3%B4-%EC%9A%94%EC%B2%AD)
-* [[DELETE] 소리 정보 삭제](https://github.com/CapstoneDesign2020/Soundee-Server/wiki/%5BDELETE%5D-%EC%86%8C%EB%A6%AC-%EC%A0%95%EB%B3%B4-%EC%82%AD%EC%A0%9C-%EC%9A%94%EC%B2%AD)
+* [[GET] 사진 리스트](https://github.com/Soptkathon-27th-nalul/nalul-Server/wiki/%5BGET%5D-%EC%82%AC%EC%A7%84-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 
 ### Write
 * [[GET] 질문](https://github.com/Soptkathon-27th-nalul/nalul-Server/wiki/%5BGET%5D-%EC%A7%88%EB%AC%B8)
