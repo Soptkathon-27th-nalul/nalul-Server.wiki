@@ -1,42 +1,40 @@
-## 현재 들리는 소리 정보 요청
+## 게시글에 대한 질문 요청
 METHOD | PATH | EXPLANATION
 ---- | ---- | ---- 
-GET | /sound | 현재 들리는 소리 정보 요청
+GET | /posts/:id| 게시글에 대한 질문 요청
 
 ### req Header
 ```
 accessToken : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjgsIm5hbWUiOiLsp4DtmJwiLCJpYXQiOjE1OTcxMTEzNDMsImV4cCI6MTU5NzExNDk0MywiaXNzIjoiZHVrc3VuZyJ9.VE1M6XqCZyrXZry9GWrvmuiMHfSK6BM9iizEkJ3nzoc"
 ```
-### req Body
-```
-NONE
-```
+### req Query
+KEY | EXPLANATION | TYPE | 
+---- | ---- | ---- 
+classId | 얼굴 부위의 고유 번호 | INTEGER
 
 - - - 
 ### res Body
-**현재 들리는 소리 정보 가져오기 성공**
+**게시글에 대한 질문 가져오기 성공**
+* questionId를 가지고 있다가 [POST] /posts 요청시 함께 보내야 함.
 ```
 {
     "status": 200,
     "success": true,
-    "message": "현재 소리 정보 가져오기 성공",
+    "message": "게시글에 대한 질문 가져오기 성공",
     "data": [
         {
-            "soundIdx": 88,
-            "class": "motor",
-            "eventdate": "2020-08-17T02:10:35.000Z",
-            "sound_userIdx": 1
+            "questionId": 10,
+            "questionText": "냄새를 못 맡는다면 어떨 것 같나요? "
         }
     ]
 }
 ```
-**현재 들리는 소리 정보 가져오기 실패**
-* 컴퓨터에서 소리를 안듣고 있다면 = 5초 안에 저장된 소리가 없음
+**게시글에 대한 질문 가져오기 실패**
 ```
 {
     "status": 400,
     "success": false,
-    "message": "현재 소리 정보가 없습니다."
+    "message": "게시글에 대한 질문이 없습니다."
 }
 ```
 **INTERNAL SERVER ERROR**
