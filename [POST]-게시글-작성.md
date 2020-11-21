@@ -5,6 +5,7 @@ POST | /posts | 게시글 작성
 
 ### req Header
 ```
+Content-Type: multipart/form-data;
 accessToken : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjgsIm5hbWUiOiLsp4DtmJwiLCJpYXQiOjE1OTcxMTEzNDMsImV4cCI6MTU5NzExNDk0MywiaXNzIjoiZHVrc3VuZyJ9.VE1M6XqCZyrXZry9GWrvmuiMHfSK6BM9iizEkJ3nzoc"
 ```
 ### req Body
@@ -12,7 +13,7 @@ accessToken : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjgsIm5hbWUiOiLsp4Dt
 {
     "classId": 1,
     "questionId": 10,
-    "imgUrl": "/parhhhhhh",
+    "img": "eye.jpg",
     "contents": "슬퍼요ㅠ_ㅠ"
 }
 ```
