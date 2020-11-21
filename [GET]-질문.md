@@ -1,7 +1,7 @@
 ## 게시글에 대한 질문 요청
 METHOD | PATH | EXPLANATION
 ---- | ---- | ---- 
-GET | /posts/:id| 게시글에 대한 질문 요청
+GET | /posts/:clssId| 게시글에 대한 질문 요청
 
 ### req Header
 ```
