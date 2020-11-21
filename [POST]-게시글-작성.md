@@ -11,9 +11,9 @@ accessToken : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjgsIm5hbWUiOiLsp4Dt
 ### req Body
 ```
 {
-    "classId": 1,
+    "classId": 3,
     "questionId": 10,
-    "img": "eye.jpg",
+    "img": "https://user-images.githubusercontent.com/61377122/99888934-e9d81800-2c93-11eb-840f-f4b08809b39a.png",
     "contents": "슬퍼요ㅠ_ㅠ"
 }
 ```
