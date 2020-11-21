@@ -41,7 +41,7 @@ NONE
 **User 테이블에 uuid가 존재하지 않을 때**
 ```
 {
-    "status": 204,
+    "status": 201,
     "success": true,
     "message": "성공",
     "data": 
